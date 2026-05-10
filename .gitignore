@@ -1,0 +1,38 @@
+# Large Databases and Data Files
+data/*.csv
+data/*.json
+data/*.sqlite
+data/*.db
+
+# Logs and Output
+output/
+logs/
+*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+env.bak/
+venv.bak/
+
+# Environment Variables
+.env
+.env.local
+
+# Node (if applicable for frontend)
+node_modules/
+dist/
+build/
+.next/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
